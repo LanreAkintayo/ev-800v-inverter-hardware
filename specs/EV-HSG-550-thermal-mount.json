@@ -1,0 +1,8 @@
+﻿{
+  "partNumber": "EV-HSG-550",
+  "revision": "A",
+  "component": "Thermal Interface Mount Pad",
+  "flatnessToleranceMm": 0.15,
+  "maxOperatingTempC": 135,
+  "supplierCode": "SUP-104"
+}
